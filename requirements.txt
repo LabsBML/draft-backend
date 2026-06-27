@@ -4,7 +4,7 @@ sqlalchemy
 pydantic
 email-validator
 httpx
-bcrypt
-passlib
 python-jose[cryptography]
 python-multipart
+passlib[bcrypt]==1.7.4
+bcrypt==4.3.0
